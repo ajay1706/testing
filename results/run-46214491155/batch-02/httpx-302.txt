@@ -1,0 +1,3 @@
+https://documentation.fordefi.com [302] [https://documentation.fordefi.com/redoc] [0] [CloudFront] [99.86.101.95] [cloudfront] [142.237609ms] [Amazon CloudFront,Amazon Web Services]
+https://auth.fordefi.com [302] [https://fordefi.com/] [42] [cloudflare] [172.64.144.74] [cloudflare] [280.972954ms] [Auth0,Cloudflare,HSTS,HTTP/3]
+https://auth.preprod.fordefi.com [302] [https://preprod.fordefi.com/] [50] [cloudflare] [104.18.43.182] [cloudflare] [435.93438ms] [Auth0,Cloudflare,HSTS,HTTP/3]
