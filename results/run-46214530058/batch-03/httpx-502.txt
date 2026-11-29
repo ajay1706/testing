@@ -1,0 +1,3 @@
+https://saigon-thegraph.roninchain.com [502] [] [16] [cloudflare] [172.66.152.197] [cloudflare] [1.262449579s] [Cloudflare]
+https://static-backend.stage.templewallet.com [502] [] [166] [502 Bad Gateway] [nginx/1.18.0 (Ubuntu)] [161.35.206.98] [446.367994ms] [Nginx:1.18.0,Ubuntu]
+https://static-backend.templewallet.com [502] [] [166] [502 Bad Gateway] [nginx/1.18.0 (Ubuntu)] [161.35.206.98] [440.282234ms] [Nginx:1.18.0,Ubuntu]
