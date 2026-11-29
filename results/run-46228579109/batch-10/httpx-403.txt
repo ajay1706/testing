@@ -1,0 +1,6 @@
+https://apiplus.squidrouter.com [403] [] [507] [403 Forbidden] [cloudflare] [104.26.6.7] [cloudflare] [184.972259ms] [Cloudflare,Cloudflare Browser Insights,HSTS,HTTP/3]
+https://analytics-api.squidrouter.com [403] [] [507] [403 Forbidden] [cloudflare] [172.67.68.83] [cloudflare] [214.178486ms] [Cloudflare,Cloudflare Browser Insights,HSTS,HTTP/3]
+https://canton.proxy.squidrouter.com [403] [] [61569] [Error ・ Cloudflare Access] [cloudflare] [104.26.6.7] [cloudflare] [470.890601ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://canton-auth.proxy.squidrouter.com [403] [] [61569] [Error ・ Cloudflare Access] [cloudflare] [104.26.7.7] [cloudflare] [480.711828ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://v2.api.squidrouter.com [403] [] [909] [403 Forbidden] [cloudflare] [104.26.6.7] [cloudflare] [268.839083ms] [Cloudflare,Cloudflare Browser Insights,HSTS,HTTP/3]
+https://v2.uat.api.squidrouter.com [403] [] [507] [403 Forbidden] [cloudflare] [172.67.68.83] [cloudflare] [433.744907ms] [Cloudflare,Cloudflare Browser Insights,HSTS,HTTP/3]

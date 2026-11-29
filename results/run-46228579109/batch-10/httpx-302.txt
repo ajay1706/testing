@@ -1,0 +1,3 @@
+https://grafana.squidrouter.com [302] [/login] [29] [cloudflare] [104.26.6.7] [cloudflare] [145.145627ms] [Cloudflare,HSTS,HTTP/3]
+https://squidweb.dev.squidrouter.com [302] [https://vercel.com/sso-api?url=https%3A%2F%2Fsquidweb.dev.squidrouter.com%2F&nonce=536dd2e27ad876ffda42a7ef7fa23e074dd3098af4fa97468157ac6673c5e5d5] [263] [cloudflare] [104.26.6.7] [cloudflare] [296.762197ms] [Cloudflare,HSTS,HTTP/3,Vercel]
+https://squidweb.uat.squidrouter.com [302] [https://vercel.com/sso-api?url=https%3A%2F%2Fsquidweb.uat.squidrouter.com%2F&nonce=ed088354a04b61c5423fc528b54b1ff93e51377f5479e6e9748bd36e2b731dc6] [263] [cloudflare] [104.26.7.7] [cloudflare] [499.822433ms] [Cloudflare,HSTS,HTTP/3,Vercel]
