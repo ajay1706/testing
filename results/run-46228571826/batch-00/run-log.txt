@@ -1,0 +1,14 @@
+[+] Batch started: Sun Nov 29 05:20:08 UTC 2026
+[+] Run ID: 46228571826
+[+] Batch name: batch-00
+[+] Batch targets:
+1inch.com
+aave.com
+app.bridgers.xyz
+[+] Running subfinder...
+[+] Subfinder completed: Sun Nov 29 05:22:15 UTC 2026
+[+] HTTPX input count: 1489
+[+] Running httpx...
+[+] httpx completed: Sun Nov 29 05:22:36 UTC 2026
+[+] httpx line count: 120
+[+] Batch completed: Sun Nov 29 05:22:36 UTC 2026
