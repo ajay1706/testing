@@ -1,0 +1,3 @@
+https://logindb-backup2.edge.app [502] [] [0] [Caddy] [46.101.9.223] [3.325218393s] [Caddy]
+https://monitor1.edge.app [502] [] [0] [Caddy] [147.182.198.226] [218.031962ms] [Caddy,HTTP/3]
+https://sync-tester-eu.edge.app [502] [] [0] [Caddy] [138.68.140.155] [298.025397ms] [Caddy,HTTP/3]
