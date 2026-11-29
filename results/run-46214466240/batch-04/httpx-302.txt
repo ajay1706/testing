@@ -1,0 +1,6 @@
+https://devtestx.safepal.com [302] [/en/] [45] [cloudflare] [104.18.31.199] [cloudflare] [163.039213ms] [Cloudflare,HSTS]
+https://m.safepal.com [302] [https://www.safepal.com/en] [67] [cloudflare] [104.18.30.199] [cloudflare] [158.403403ms] [Cloudflare,HSTS]
+https://mrmod-staging.nu.fi [302] [/login] [0] [cloudflare] [172.67.74.246] [cloudflare] [273.622256ms] [Cloudflare,HSTS,HTTP/3]
+https://safepal.com [302] [https://www.safepal.com/en] [67] [cloudflare] [104.18.30.199] [cloudflare] [155.816329ms] [Cloudflare,HSTS]
+https://support.nu.fi [302] [https://support.nu.fi/support/home] [100] [cloudflare] [104.26.12.202] [cloudflare] [296.324211ms] [Amazon S3,Amazon Web Services,Cloudflare,Cloudflare Bot Management,Envoy,HSTS,HTTP/3]
+https://www.safepal.com [302] [/en] [44] [cloudflare] [104.18.30.199] [cloudflare] [358.797848ms] [Cloudflare,HSTS]
