@@ -1,0 +1,2 @@
+http://autodiscover.justlend.org [302] [https://autodiscover-service.mail.us-east-1.awsapps.com:443/] [110] [302 Found] [awselb/2.0] [107.23.117.212] [52.020152ms] [Amazon ELB,Amazon Web Services]
+https://support.justlend.org [302] [https://support.justlend.org/hc] [0] [cloudflare] [216.198.53.11] [394.217064ms] [Cloudflare,Cloudflare Bot Management,Envoy,HSTS,Zendesk]
