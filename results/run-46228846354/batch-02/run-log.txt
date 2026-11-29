@@ -1,0 +1,13 @@
+[+] Batch started: Sun Nov 29 05:23:53 UTC 2026
+[+] Run ID: 46228846354
+[+] Batch name: batch-02
+[+] Batch targets:
+nftgo.io
+phosphor.xyz
+[+] Running subfinder...
+[+] Subfinder completed: Sun Nov 29 05:24:54 UTC 2026
+[+] HTTPX input count: 671
+[+] Running httpx...
+[+] httpx completed: Sun Nov 29 05:26:37 UTC 2026
+[+] httpx line count: 61
+[+] Batch completed: Sun Nov 29 05:26:37 UTC 2026
