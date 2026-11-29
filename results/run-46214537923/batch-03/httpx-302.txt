@@ -1,0 +1,4 @@
+https://safe-client.safe.global [302] [/api] [0] [] [18.238.96.56] [cloudfront] [196.747746ms] [Amazon CloudFront,Amazon Web Services]
+https://jobs.safe.global [302] [https://jobs.safe.global/companies] [138] [302 Found] [nginx] [3.222.67.212] [297.914114ms] [HSTS,Nginx]
+https://auth.safe.global [302] [https://safe.global/] [42] [cloudflare] [172.64.153.85] [cloudflare] [348.602374ms] [Auth0,Cloudflare,Cloudflare Bot Management,HSTS,HTTP/3]
+https://support.shield.app [302] [https://support.shield.app/en/] [0] [cloudflare] [104.21.27.108] [cloudflare] [414.522718ms] [Cloudflare,HTTP/3]

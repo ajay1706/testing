@@ -1,0 +1,2 @@
+https://api.safe.global [403] [] [43] [CloudFront] [65.9.126.88] [cloudfront] [57.559065ms] [Amazon CloudFront,Amazon Web Services]
+https://safe-transaction-assets.safe.global [403] [] [111] [AmazonS3] [52.85.132.82] [cloudfront] [569.931974ms] [Amazon CloudFront,Amazon S3,Amazon Web Services,HSTS]
