@@ -1,0 +1,14 @@
+[+] Batch started: Sun Nov 29 05:24:05 UTC 2026
+[+] Run ID: 46228579109
+[+] Batch name: batch-05
+[+] Batch targets:
+pump.fun
+quizmatch.games
+rails.xyz
+[+] Running subfinder...
+[+] Subfinder completed: Sun Nov 29 05:25:26 UTC 2026
+[+] HTTPX input count: 478
+[+] Running httpx...
+[+] httpx completed: Sun Nov 29 05:26:26 UTC 2026
+[+] httpx line count: 200
+[+] Batch completed: Sun Nov 29 05:26:26 UTC 2026
