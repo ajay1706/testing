@@ -1,0 +1,14 @@
+[+] Batch started: Sun Nov 29 05:20:18 UTC 2026
+[+] Run ID: 46228587395
+[+] Batch name: batch-00
+[+] Batch targets:
+transit.finance
+trojan.com
+tronscan.org
+[+] Running subfinder...
+[+] Subfinder completed: Sun Nov 29 05:21:57 UTC 2026
+[+] HTTPX input count: 239
+[+] Running httpx...
+[+] httpx completed: Sun Nov 29 05:22:20 UTC 2026
+[+] httpx line count: 59
+[+] Batch completed: Sun Nov 29 05:22:20 UTC 2026
