@@ -1,0 +1,4 @@
+http://fullnode.testnet.aptos.nightly.app [308] [https://fullnode.testnet.aptos.nightly.app/] [0] [Caddy] [136.243.176.175] [289.190669ms] [Caddy]
+http://index.testnet.aptos.nightly.app [308] [https://index.testnet.aptos.nightly.app/] [0] [Caddy] [136.243.176.175] [322.64083ms] [Caddy]
+https://www.petra.app [308] [https://petra.app/] [15] [Vercel] [76.76.21.98] [179.622277ms] [HSTS,Vercel]
+https://www.novawallet.io [308] [https://novawallet.io/] [58] [Framer/0a675d1] [31.43.161.6] [223.904301ms] [Framer Sites,HSTS,HTTP/3,React]

@@ -1,0 +1,6 @@
+https://api.nightly.app [502] [] [166] [502 Bad Gateway] [nginx/1.18.0 (Ubuntu)] [95.216.243.233] [534.320743ms] [Nginx:1.18.0,Ubuntu]
+https://fogo.rpc.nightly.app [502] [] [568] [502 Bad Gateway] [nginx/1.18.0 (Ubuntu)] [95.216.243.233] [533.491755ms] [Nginx:1.18.0,Ubuntu]
+https://huly.nightly.app [502] [] [166] [502 Bad Gateway] [nginx/1.18.0 (Ubuntu)] [95.216.243.233] [554.030983ms] [Nginx:1.18.0,Ubuntu]
+https://plane.nightly.app [502] [] [166] [502 Bad Gateway] [nginx/1.18.0 (Ubuntu)] [95.216.243.233] [591.856449ms] [Nginx:1.18.0,Ubuntu]
+https://price.api.nightly.app [502] [] [568] [502 Bad Gateway] [nginx/1.18.0 (Ubuntu)] [95.216.243.233] [623.626541ms] [Nginx:1.18.0,Ubuntu]
+https://sui.api.nightly.app [502] [] [166] [502 Bad Gateway] [nginx/1.18.0 (Ubuntu)] [95.216.243.233] [602.723858ms] [Nginx:1.18.0,Ubuntu]
