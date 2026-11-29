@@ -1,0 +1,6 @@
+https://airdrop-2-stats.aqua.network [502] [] [16] [cloudflare] [172.67.71.11] [cloudflare] [300.051956ms] [Cloudflare]
+https://api-explorer-staging.just.money [502] [] [332] [502 Server Error] [] [34.49.4.8] [google] [244.756276ms] [HTTP/3]
+https://dd.magiceden.io [502] [] [507] [ERROR: The request could not be satisfied] [CloudFront] [13.249.30.35] [cloudfront] [2.336117348s] [Amazon CloudFront,Amazon Web Services,HSTS]
+https://developer.cudis.xyz [502] [] [932] [ERROR: The request could not be satisfied] [] [18.161.6.85] [cloudfront] [150.175778ms] [Amazon CloudFront,Amazon Web Services]
+https://prd.galxe.com [502] [] [960] [ERROR: The request could not be satisfied] [CloudFront] [52.85.129.15] [cloudfront] [177.139513ms] [Amazon CloudFront,Amazon Web Services]
+https://rh-pamm.capricorn.exchange [502] [] [166] [502 Bad Gateway] [nginx/1.24.0 (Ubuntu)] [3.64.109.98] [385.656894ms] [Nginx:1.24.0,Ubuntu]
