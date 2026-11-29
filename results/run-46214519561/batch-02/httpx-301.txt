@@ -1,0 +1,8 @@
+https://docs.electrum.org [301] [https://electrum.readthedocs.io/] [0] [cloudflare] [172.67.179.87] [cloudflare] [447.233311ms] [Cloudflare,HSTS,HTTP/3]
+https://blog.getalby.com [301] [https://getalby.com/blog/] [530] [301 Moved Permanently] [cloudflare] [104.26.5.112] [cloudflare] [457.036461ms] [Cloudflare,Cloudflare Browser Insights,HSTS]
+https://info.getalby.com [301] [https://getalby.com/] [528] [301 Moved Permanently] [cloudflare] [104.26.5.112] [cloudflare] [38.216215ms] [Cloudflare,Cloudflare Browser Insights]
+https://nwc.getalby.com [301] [https://albyhub.com/] [167] [301 Moved Permanently] [cloudflare] [172.67.72.39] [cloudflare] [68.058492ms] [Cloudflare]
+https://notary.electrum.org [301] [https://notary.electrum.org/n] [169] [301 Moved Permanently] [nginx/1.26.3] [195.201.207.61] [390.083745ms] [Nginx:1.26.3]
+http://cosigner.electrum.org [301] [https://cosigner.electrum.org/] [178] [301 Moved Permanently] [nginx] [88.198.54.148] [189.035412ms] [HSTS,Nginx]
+https://relay.getalby.com [301] [https://getalby.com] [54] [cloudflare] [104.26.5.112] [cloudflare] [8.455980081s] [Cloudflare,HSTS]
+https://www.foundation.xyz [301] [https://foundation.xyz/] [0] [cloudflare] [23.227.38.74] [5.08500773s] [Cloudflare,HSTS,HTTP/3,Shopify]
