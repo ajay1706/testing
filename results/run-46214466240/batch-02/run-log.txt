@@ -1,0 +1,14 @@
+[+] Batch started: Sun Nov 29 02:11:05 UTC 2026
+[+] Run ID: 46214466240
+[+] Batch name: batch-02
+[+] Batch targets:
+fearlesswallet.io
+freighter.app
+gerowallet.io
+[+] Running subfinder...
+[+] Subfinder completed: Sun Nov 29 02:12:12 UTC 2026
+[+] HTTPX input count: 77
+[+] Running httpx...
+[+] httpx completed: Sun Nov 29 02:12:23 UTC 2026
+[+] httpx line count: 26
+[+] Batch completed: Sun Nov 29 02:12:23 UTC 2026
