@@ -1,0 +1,7 @@
+https://analytics.carbondefi.xyz [404] [] [272] [404 Page not found] [] [216.239.36.21] [google] [69.300899ms]
+https://www.analytics.carbondefi.xyz [404] [] [272] [404 Page not found] [] [192.178.155.121] [google] [79.308299ms]
+https://api.bttinfergrid.ai [404] [] [19] [] [100.52.41.219] [124.913304ms] [HSTS]
+https://mcp.carbondefi.xyz [404] [] [3393] [Carbon DeFi MCP Server] [cloudflare] [172.67.211.175] [cloudflare] [194.817338ms] [Cloudflare,Cloudflare Browser Insights,Google Cloud,Google Cloud CDN,Google Cloud Trace,HTTP/3]
+https://dev-api.capricorn.exchange [404] [] [139] [Error] [nginx/1.24.0 (Ubuntu)] [3.64.109.98] [385.884363ms] [Express,Nginx:1.24.0,Node.js,Ubuntu]
+https://dex-mn-prod.capricorn.exchange [404] [] [9] [cloudflare] [104.26.4.87] [cloudflare] [462.598189ms] [Cloudflare,HSTS]
+https://dex-tn-prod.capricorn.exchange [404] [] [9] [cloudflare] [172.67.71.212] [cloudflare] [719.648121ms] [Cloudflare,HSTS]
