@@ -1,0 +1,5 @@
+https://checkout-admin.exodus.com [307] [/login] [15] [cloudflare] [104.18.36.212] [cloudflare] [160.405838ms] [Cloudflare,HSTS,Vercel]
+https://checkout-dashboard.exodus.com [307] [/sign-in] [15] [cloudflare] [104.18.36.212] [cloudflare] [234.851504ms] [Cloudflare,HSTS,Vercel]
+https://checkout.exodus.com [307] [/pay/not-found] [36863] [Exodus Checkout] [cloudflare] [104.18.36.212] [cloudflare] [331.996209ms] [Cloudflare,HSTS,Vercel]
+https://eval.galileo.jup.ag [307] [/login?redirect=%2F] [19] [] [108.138.85.110] [cloudfront] [477.524822ms] [Amazon CloudFront,Amazon Web Services]
+https://offerbook.jup.ag [307] [/borrow] [44906] [Offerbook | Decentralized Lending on Solana] [cloudflare] [172.64.144.197] [cloudflare] [305.07776ms] [Cloudflare,Cloudflare Browser Insights,HSTS,HTTP/3,Vercel]
