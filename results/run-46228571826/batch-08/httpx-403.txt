@@ -1,0 +1,4 @@
+https://gw-lend-api.jup.ag [403] [] [55] [cloudflare] [104.18.43.59] [cloudflare] [293.017606ms] [Cloudflare,HTTP/3]
+https://internal-api-staging.jup.ag [403] [] [12] [CloudFront] [3.167.69.44] [cloudfront] [172.880853ms] [Amazon CloudFront,Amazon Web Services,HSTS]
+https://perps.jumper.xyz [403] [] [2622] [Jumper Perps] [cloudflare] [172.66.43.120] [cloudflare] [1.039339753s] [Cloudflare,HSTS]
+https://rwa.jumper.xyz [403] [] [2622] [Jumper Perps] [cloudflare] [172.66.43.120] [cloudflare] [4.038048587s] [Cloudflare,HSTS]
