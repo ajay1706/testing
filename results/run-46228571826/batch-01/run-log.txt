@@ -1,0 +1,14 @@
+[+] Batch started: Sun Nov 29 05:20:10 UTC 2026
+[+] Run ID: 46228571826
+[+] Batch name: batch-01
+[+] Batch targets:
+app.upshift.finance
+aqua.network
+axiom.trade
+[+] Running subfinder...
+[+] Subfinder completed: Sun Nov 29 05:22:26 UTC 2026
+[+] HTTPX input count: 487
+[+] Running httpx...
+[+] httpx completed: Sun Nov 29 05:23:00 UTC 2026
+[+] httpx line count: 177
+[+] Batch completed: Sun Nov 29 05:23:00 UTC 2026
