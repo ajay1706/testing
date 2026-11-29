@@ -1,0 +1,14 @@
+[+] Batch started: Sun Nov 29 05:24:17 UTC 2026
+[+] Run ID: 46228571826
+[+] Batch name: batch-06
+[+] Batch targets:
+exponent.finance
+fairside.io
+galxe.com
+[+] Running subfinder...
+[+] Subfinder completed: Sun Nov 29 05:25:49 UTC 2026
+[+] HTTPX input count: 780
+[+] Running httpx...
+[+] httpx completed: Sun Nov 29 05:26:59 UTC 2026
+[+] httpx line count: 83
+[+] Batch completed: Sun Nov 29 05:26:59 UTC 2026

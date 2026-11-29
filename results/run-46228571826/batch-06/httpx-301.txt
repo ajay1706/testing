@@ -1,0 +1,6 @@
+https://beta.galxe.com [301] [https://www.galxe.com/] [0] [istio-envoy] [34.36.174.15] [google] [179.769482ms] [Google Cloud,Google Cloud CDN,HSTS,HTTP/3]
+https://dao-forum.galxe.com [301] [http://forum.gravity.xyz/] [0] [istio-envoy] [34.149.3.84] [google] [116.079242ms] [Google Cloud,Google Cloud CDN,HSTS,HTTP/3]
+https://forum.galxe.com [301] [http://forum.gravity.xyz/] [0] [istio-envoy] [34.149.3.84] [google] [102.593208ms] [Google Cloud,Google Cloud CDN,HSTS,HTTP/3]
+https://galxe.com [301] [https://www.galxe.com/] [0] [istio-envoy] [34.149.3.84] [google] [115.597943ms] [Google Cloud,Google Cloud CDN,HSTS,HTTP/3]
+https://newsletter.galxe.com [301] [http://gal.xyz/newslettersignup/] [0] [AmazonS3] [99.86.101.99] [cloudfront] [146.698456ms] [Amazon CloudFront,Amazon S3,Amazon Web Services]
+https://v2.app.galxe.com [301] [https://app.galxe.com/] [0] [istio-envoy] [34.149.3.84] [google] [96.160098ms] [Google Cloud,Google Cloud CDN,HSTS,HTTP/3]
