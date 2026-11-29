@@ -1,0 +1,14 @@
+[+] Batch started: Sun Nov 29 02:14:20 UTC 2026
+[+] Run ID: 46214509235
+[+] Batch name: batch-04
+[+] Batch targets:
+phantom.com
+rabby.io
+rainbow.me
+[+] Running subfinder...
+[+] Subfinder completed: Sun Nov 29 02:15:15 UTC 2026
+[+] HTTPX input count: 225
+[+] Running httpx...
+[+] httpx completed: Sun Nov 29 02:15:39 UTC 2026
+[+] httpx line count: 69
+[+] Batch completed: Sun Nov 29 02:15:39 UTC 2026
