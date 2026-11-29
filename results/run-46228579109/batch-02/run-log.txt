@@ -1,0 +1,14 @@
+[+] Batch started: Sun Nov 29 05:20:25 UTC 2026
+[+] Run ID: 46228579109
+[+] Batch name: batch-02
+[+] Batch targets:
+monorail.xyz
+ondo.finance
+orca.so
+[+] Running subfinder...
+[+] Subfinder completed: Sun Nov 29 05:22:15 UTC 2026
+[+] HTTPX input count: 450
+[+] Running httpx...
+[+] httpx completed: Sun Nov 29 05:22:51 UTC 2026
+[+] httpx line count: 115
+[+] Batch completed: Sun Nov 29 05:22:51 UTC 2026
