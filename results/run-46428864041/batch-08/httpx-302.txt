@@ -1,0 +1,3 @@
+https://alan-dash.dev.sequent.inc [302] [/oauth2/sign_in?rd=https://alan-dash.dev.sequent.inc/] [0] [Caddy] [52.49.81.233] [417.690973ms] [Caddy,HTTP/3]
+https://test.login.stables.money [302] [https://login.stables.money/] [50] [cloudflare] [172.64.147.52] [cloudflare] [310.74209ms] [Auth0,Cloudflare,HSTS,HTTP/3]
+https://health-prod.api.staging.stables.money [302] [https://health-prod.api.staging.stables.money:443/platform-health/] [110] [302 Found] [awselb/2.0] [3.104.249.42] [458.704957ms] [Amazon ELB,Amazon Web Services]
