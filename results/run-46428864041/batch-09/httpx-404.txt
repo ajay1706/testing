@@ -1,0 +1,6 @@
+https://assets.testnet.variational.io [404] [] [0] [cloudflare] [104.18.23.115] [cloudflare] [108.690107ms] [Cloudflare,Cloudflare Bot Management,HSTS,HTTP/3]
+https://api.omni.testnet.variational.io [404] [] [62] [cloudflare] [104.18.30.188] [cloudflare] [119.469476ms] [Cloudflare]
+https://assets.variational.io [404] [] [0] [cloudflare] [104.18.22.115] [cloudflare] [166.345012ms] [Cloudflare,Cloudflare Bot Management,HSTS,HTTP/3]
+https://pay.supertake.com [404] [] [1009] [Pay Link Not Found] [] [100.49.0.246] [191.385666ms]
+https://omni-client-api.testnet.ap-northeast-1.variational.io [404] [] [0] [cloudflare] [104.18.23.115] [cloudflare] [314.833797ms] [Cloudflare,Cloudflare Bot Management,HSTS,HTTP/3]
+https://omni-client-api.prod.ap-northeast-1.variational.io [404] [] [0] [cloudflare] [104.18.23.115] [cloudflare] [408.849332ms] [Cloudflare,Cloudflare Bot Management,HSTS,HTTP/3]
