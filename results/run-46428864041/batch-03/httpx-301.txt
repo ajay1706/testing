@@ -1,0 +1,5 @@
+https://brasil.lemon.me [301] [https://www.lemon.me/pt-BR] [0] [CloudFront] [52.84.20.19] [cloudfront] [78.993868ms] [Amazon CloudFront,Amazon Web Services]
+https://en.lemon.me [301] [https://www.lemon.me/en] [0] [CloudFront] [52.85.132.60] [cloudfront] [185.188138ms] [Amazon CloudFront,Amazon Web Services]
+https://wiki.lemon.me [301] [https://wiki.lemon.me/es-ar] [354] [Redirecting to https://wiki.lemon.me/es-ar] [nginx] [34.174.97.209] [google] [204.808859ms] [Nginx,SiteGround]
+https://www.la.lemon.me [301] [https://la.lemon.me/] [162] [301 Moved Permanently] [nginx] [192.0.78.136] [72.46479ms] [HSTS,Nginx]
+http://www.wiki.lemon.me [301] [https://www.wiki.lemon.me/] [24] [nginx] [34.174.97.209] [google] [59.088398ms] [Nginx]
