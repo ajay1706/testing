@@ -1,0 +1,4 @@
+https://link.re.xyz [302] [https://re.xyz/] [0] [] [52.72.49.79] [206.550222ms] [HSTS]
+https://staging.app.re.xyz [302] [https://vercel.com/sso-api?url=https%3A%2F%2Fstaging.app.re.xyz%2F&nonce=f3a9695ec5c3922f8c6f0091b76481e8020e6b1656d29bb479b5b7d154d98c33] [263] [Vercel] [216.150.16.1] [454.68106ms] [HSTS,Vercel]
+https://staging.re.xyz [302] [https://vercel.com/sso-api?url=https%3A%2F%2Fstaging.re.xyz%2F&nonce=170a13b51ce15861a95740e9b89d31cb5b709c70d7f22728a335481709cdea90] [263] [Vercel] [66.33.60.66] [452.835157ms] [HSTS,Vercel]
+https://varo-coolify.rialto.xyz [302] [https://varo-coolify.rialto.xyz/login] [761] [Redirecting to https://varo-coolify.rialto.xyz/login] [cloudflare] [104.21.59.33] [cloudflare] [469.86958ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
