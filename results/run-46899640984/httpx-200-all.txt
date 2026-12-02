@@ -1,0 +1,6 @@
+https://artisan.cash [200] [] [1155234] [Pay bills with stablecoins, no off-ramp | artisan.cash] [cloudflare] [172.67.145.136] [cloudflare] [439.872323ms] [Cloudflare,Cloudflare Browser Insights,HSTS,HTTP/3,Vercel]
+https://demo.perp.com [200] [] [2107] [Perp.com] [] [46.224.133.252] [347.295401ms] [HTTP/3]
+https://growth.perp.com [200] [] [904] [Perp.com Growth] [] [46.224.133.252] [404.379079ms] [HSTS,HTTP/3]
+https://payme.artisan.cash [200] [] [563642] [Get paid with one link | artisan.cash] [cloudflare] [104.21.81.176] [cloudflare] [655.550346ms] [Cloudflare,Cloudflare Browser Insights,HSTS,HTTP/3,Vercel]
+https://perp.com [200] [] [61143] [Perp.com — Your predictions deserve leverage.] [Vercel] [216.150.1.1] [186.968899ms] [Amazon S3,Amazon Web Services,Google Analytics,HSTS,Vercel]
+https://widget.artisan.cash [200] [] [917] [Widget] [cloudflare] [172.67.145.136] [cloudflare] [615.432832ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
