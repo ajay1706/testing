@@ -1,0 +1,14 @@
+[+] Batch started: Thu Dec  3 17:37:05 UTC 2026
+[+] Run ID: 47163946097
+[+] Batch name: batch-02
+[+] Batch targets:
+dlt-finance.com
+goldfishgold.com
+humanity.org
+[+] Running subfinder...
+[+] Subfinder completed: Thu Dec  3 17:38:36 UTC 2026
+[+] HTTPX input count: 358
+[+] Running httpx...
+[+] httpx completed: Thu Dec  3 17:39:05 UTC 2026
+[+] httpx line count: 205
+[+] Batch completed: Thu Dec  3 17:39:06 UTC 2026
