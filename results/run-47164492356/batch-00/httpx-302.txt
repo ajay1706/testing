@@ -1,0 +1,2 @@
+https://email.antarctic.exchange [302] [https://email.secureserver.net:443/auth] [110] [302 Found] [awselb/2.0] [76.223.17.250] [143.796913ms] [Amazon ELB,Amazon Web Services]
+https://support.antarctic.exchange [302] [https://support.antarctic.exchange/en/] [0] [cloudflare] [172.64.150.18] [cloudflare] [544.060697ms] [Cloudflare,Cloudflare Bot Management,HSTS]
