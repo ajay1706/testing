@@ -1,0 +1,14 @@
+[+] Batch started: Thu Dec  3 17:36:48 UTC 2026
+[+] Run ID: 47163946097
+[+] Batch name: batch-03
+[+] Batch targets:
+invo.com
+ir.superplanet.com
+justoken.com
+[+] Running subfinder...
+[+] Subfinder completed: Thu Dec  3 17:38:24 UTC 2026
+[+] HTTPX input count: 68
+[+] Running httpx...
+[+] httpx completed: Thu Dec  3 17:38:40 UTC 2026
+[+] httpx line count: 29
+[+] Batch completed: Thu Dec  3 17:38:40 UTC 2026
