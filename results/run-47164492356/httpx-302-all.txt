@@ -1,0 +1,7 @@
+https://apex.gum.ag [302] [https://vercel.com/sso-api?url=https%3A%2F%2Fapex.gum.ag%2F&nonce=69993ecb3dbf6fc3ec161617e9c71aae0542729e74b968c73b74111b2830fa59] [263] [cloudflare] [172.66.153.192] [cloudflare] [374.211183ms] [Cloudflare,HSTS,Vercel]
+https://developer.rise.trade [302] [/reference] [32] [cloudflare] [104.16.241.118] [cloudflare] [134.567782ms] [Cloudflare,Cloudflare Bot Management,HSTS,HTTP/3,Render]
+https://email.antarctic.exchange [302] [https://email.secureserver.net:443/auth] [110] [302 Found] [awselb/2.0] [76.223.17.250] [143.796913ms] [Amazon ELB,Amazon Web Services]
+https://go.rise.trade [302] [https://bitly.com/pages/landing/branded-short-domains-powered-by-bitly?bsd=go.rise.trade] [111] [nginx] [67.199.248.13] [179.109876ms] [HSTS,HTTP/3,Nginx]
+https://gum-relay-ops.gum.ag [302] [https://vercel.com/sso-api?url=https%3A%2F%2Fgum-relay-ops.gum.ag%2F&nonce=2a9a9997f9405e0efe5c2834e57e363307fea08edd46b9a721874b483e7625e5] [263] [Vercel] [64.239.123.129] [318.832198ms] [HSTS,Vercel]
+https://staging.gum.ag [302] [https://vercel.com/sso-api?url=https%3A%2F%2Fstaging.gum.ag%2F&nonce=2a0aa0b893ac0ad0fdfb1cf096f7216827f5210694c616c312e71d769c381341] [263] [cloudflare] [172.66.153.192] [cloudflare] [550.82313ms] [Cloudflare,HSTS,Vercel]
+https://support.antarctic.exchange [302] [https://support.antarctic.exchange/en/] [0] [cloudflare] [172.64.150.18] [cloudflare] [544.060697ms] [Cloudflare,Cloudflare Bot Management,HSTS]
