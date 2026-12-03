@@ -1,0 +1,14 @@
+[+] Batch started: Thu Dec  3 17:39:46 UTC 2026
+[+] Run ID: 47164492356
+[+] Batch name: batch-01
+[+] Batch targets:
+app.reya.xyz
+app.txflow.com
+bulk.trade
+[+] Running subfinder...
+[+] Subfinder completed: Thu Dec  3 17:41:17 UTC 2026
+[+] HTTPX input count: 44
+[+] Running httpx...
+[+] httpx completed: Thu Dec  3 17:41:20 UTC 2026
+[+] httpx line count: 15
+[+] Batch completed: Thu Dec  3 17:41:20 UTC 2026
