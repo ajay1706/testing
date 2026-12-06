@@ -1,0 +1,7 @@
+https://oauth.dexari.com [200] [] [1250] [Redirecting back to your app] [cloudflare] [104.18.1.52] [cloudflare] [129.69744ms] [Cloudflare]
+https://dexari.com [200] [] [176816] [Dexari – Trade Perps Onchain, Anywhere] [cloudflare] [104.18.0.52] [cloudflare] [175.589104ms] [Cloudflare,Cloudflare Browser Insights]
+https://help.dexari.com [200] [] [160404] [Welcome - Dexari Help Center] [Vercel] [66.33.60.35] [211.940344ms] [Cloudflare,HSTS,Vercel]
+https://app.velocity.exchange [200] [] [71721] [Velocity Exchange] [Vercel] [216.150.1.1] [278.243902ms] [HSTS,Next.js,Node.js,React,Vercel,Webpack]
+https://www.dexari.com [200] [] [176816] [Dexari – Trade Perps Onchain, Anywhere] [cloudflare] [104.18.1.52] [cloudflare] [120.913216ms] [Cloudflare,Cloudflare Browser Insights]
+https://testnet.kiloex.io [200] [] [3729] [KiloEx Trade] [Netlify] [52.52.192.191] [451.238168ms] [Google Analytics,Google Tag Manager,HSTS,Netlify]
+https://oauth-origin.dexari.com [200] [] [1747] [OAuth Origin] [cloudflare] [104.18.1.52] [cloudflare] [477.910222ms] [Cloudflare]
