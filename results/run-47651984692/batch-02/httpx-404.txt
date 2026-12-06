@@ -1,0 +1,3 @@
+https://download.vooi.io [404] [] [0] [cloudflare] [104.26.7.119] [cloudflare] [214.239394ms] [Cloudflare,HTTP/3]
+https://static.vooi.io [404] [] [0] [cloudflare] [104.26.6.119] [cloudflare] [303.612115ms] [Cloudflare,HTTP/3]
+https://perps-api.vooi.io [404] [] [63] [cloudflare] [104.26.7.119] [cloudflare] [374.073372ms] [Cloudflare,Fly.io,HTTP/3]
